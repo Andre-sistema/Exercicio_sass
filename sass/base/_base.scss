@@ -1,0 +1,12 @@
+@use '../utils/variables';
+
+body {
+  background-color: variables.$color-bg;
+  color: variables.$color-text;
+}
+
+.container {
+  width: 90%;
+  max-width: variables.$container-width;
+  margin: 0 auto;
+}

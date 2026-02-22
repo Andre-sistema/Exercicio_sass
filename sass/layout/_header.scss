@@ -1,0 +1,12 @@
+@use '../utils/variables';
+
+header {
+  background-color: variables.$color-primary;
+  padding: 16px 0;
+
+  .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
